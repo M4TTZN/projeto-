@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jornada Social: A Grande Aventura</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <aside class="game-ui">
+            <div class="logo">Jornada <span>Social</span></div>
+            
+            <div class="stats-panel">
+                <div class="stat-item">⭐ Pontos: <span id="stars">0</span></div>
+                <div class="stat-item">📍 Casa: <span id="current-step">0</span>/100</div>
+            </div>
+
+            <div class="dice-section">
+                <div id="dice-display">?</div>
+                <button id="roll-btn" class="btn-main" onclick="rollDice()">🎲 Rolar Dado</button>
+            </div>
+
+            <div class="deck-section">
+                <p>Sua vez! Puxe uma carta:</p>
+                <button id="draw-normal" class="card-btn common" onclick="drawCard(false)" disabled>CARTA COMUM</button>
+                <button id="draw-hard" class="card-btn hard" onclick="drawCard(true)" disabled>🔥 DESAFIO 🔥</button>
+            </div>
+        </aside>
+
+        <main id="viewport">
+            <div id="game-path">
+                <div id="player">🚀</div>
+            </div>
+        </main>
+    </div>
+
+    <div id="modal" class="modal hidden">
+        <div class="card-popup" id="card-body">
+            <div id="card-header">SITUAÇÃO</div>
+            <p id="question-text"></p>
+            <div id="options-box"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
